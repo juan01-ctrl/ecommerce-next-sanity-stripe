@@ -1,0 +1,1 @@
+/* Updated component with modern styles */
